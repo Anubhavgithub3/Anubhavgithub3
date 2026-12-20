@@ -1,16 +1,17 @@
-## Hi there 👋
+## 👋 Hi, I'm Anubhav!
 
-<!--
-**Anubhavgithub3/Anubhavgithub3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 I'm a Computer Science and Engineering student at **VIT-AP University**.
 
-Here are some ideas to get you started:
+💻 I enjoy coding, problem-solving, and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- ☕ Currently learning **Java and Data Structures & Algorithms**.
+- 🌐 Exploring **Full-Stack Web Development**.
+- 🤖 Interested in **Machine Learning and Artificial Intelligence**.
+- 🚀 Building projects to improve my development skills.
+- 🎯 Always eager to learn, grow, and turn ideas into real-world applications.
+
+### 💡 My Goal
+
+To become a skilled software developer by continuously learning, practising, and building meaningful projects.
+
+**"Learning every day, coding every day, growing every day."**
